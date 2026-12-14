@@ -257,6 +257,24 @@
       "keywords": ["victorialogs", "victoriametrics", "observability", "logs", "metrics", "mcp", "kubernetes", "read-only"],
       "category": "devops",
       "license": "MIT"
+    },
+    {
+      "name": "apple-gift-card",
+      "source": "./plugins/apple-gift-card-skill",
+      "version": "1.0.0",
+      "description": "美区 Apple 电子礼品卡 · Amazon 下单与查单、邮件领取、访问受限排查和 App Store 兑换",
+      "author": {
+        "name": "alexxxiong"
+      },
+      "license": "MIT",
+      "keywords": [
+        "apple",
+        "gift-card",
+        "amazon",
+        "app-store",
+        "activationspot"
+      ],
+      "category": "utility"
     }
   ]
 }

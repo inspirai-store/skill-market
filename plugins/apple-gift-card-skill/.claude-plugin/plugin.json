@@ -1,0 +1,9 @@
+{
+  "name": "apple-gift-card",
+  "version": "1.0.0",
+  "description": "美区 Apple 电子礼品卡 · Amazon 下单与查单、邮件领取、访问受限排查和 App Store 兑换",
+  "author": {
+    "name": "alexxxiong"
+  },
+  "license": "MIT"
+}

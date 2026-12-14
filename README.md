@@ -39,6 +39,7 @@ Then browse and install plugins:
 | [voice-studio](./plugins/voice-studio/) | 声音试听与配音 - 百炼 / MiniMax 音色筛选、A/B 比较、常用声线、缓存与音频导出 |
 | [blog-publish](./plugins/blog-publish/) | 博客发布 - 多媒体准备、草稿、固定版本审核、发布与撤回，支持 Windows/macOS CLI |
 | [victoria-observability](./plugins/victoria-observability/) | Victoria 只读观测 - 日志/指标关联分析、客户端初始化与 MCP 接入，支持 Codex 和 Claude Code 技能用法 |
+| [apple-gift-card](./plugins/apple-gift-card-skill/) | 美区 Apple 电子礼品卡 · Amazon 下单与查单、邮件领取、访问受限排查和 App Store 兑换 |
 
 ## Install a specific plugin
 
